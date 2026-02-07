@@ -1,0 +1,10 @@
+npm init -y 
+npm i  --save-dev  vite
+
+create index.html
+
+run => run vite
+
+install gsap => npm i gsap
+
+

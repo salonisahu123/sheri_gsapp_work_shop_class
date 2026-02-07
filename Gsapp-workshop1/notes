@@ -1,0 +1,12 @@
+create index.html
+npm init -y
+npm i --save-dev vite
+npx vite 
+browser pr = localhost:5173 // use of SCSS
+
+htmlcsskrnan hai-------------------------------------
+
+npm i gsap
+npx vite
+
+textillate.js website anitions
